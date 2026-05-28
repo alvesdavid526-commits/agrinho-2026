@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Agrinho 2026 - Sustentabilidade</title>
+    <style>
+        /* Estilos Gerais e Cores da Natureza */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f7faf7;
+            color: #2c3e50;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho Principal */
+        header {
+            background: linear-gradient(135deg, #1b5e20 0%, #2e7d32 100%);
+            color: white;
+            padding: 3.5rem 1rem;
+            text-align: center;
+            border-bottom: 6px solid #81c784;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 0.8rem;
+            letter-spacing: 1px;
+        }
+
+        header .lema {
+            font-size: 1.3rem;
+            font-style: italic;
+            color: #e8f5e9;
+            max-width: 800px;
+            margin: 0 auto;
+            font-weight: 300;
+        }
+
+        /* Menu de Navegação */
+        nav {
+            background-color: #0c3813;
+            display: flex;
+            justify-content: center;
+            padding: 0.7rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1.2rem;
+            margin: 0 0.5rem;
+            font-weight: bold;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: #81c784;
+            color: #0c3813;
+        }
+
+        /* Container de Conteúdo */
+        .container {
+            max-width: 1100px;
+            margin: 2.5rem auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Estilização das Seções */
+        section {
+            background: white;
+            padding: 2.5rem;
+            margin-bottom: 2.5rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+            border-left: 5px solid #2e7d32;
+        }
+
+        h2 {
+            color: #1b5e20;
+            margin-bottom: 1.2rem;
+            font-size: 1.8rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            font-size: 1.05rem;
+            color: #4a5568;
+            text-align: justify;
+        }
+
+        /* Destaque para o Equilíbrio (Painel Lado a Lado) */
+        .equilibrio-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-top: 1.5rem;
+        }
+
+        .coluna {
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+
+        .agro-forte {
+            background-color: #efebe9;
+            border-top: 4px solid #5d4037;
+        }
+
+        .futuro-sustentavel {
+            background-color: #e8f5e9;
+            border-top: 4px solid #2e7d32;
+        }
+
+        .coluna h3 {
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+
+        /* Grid de Trabalhos Escolares */
+        .grid-trabalhos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .card {
+            background: #fdfdfd;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 1.5rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+        }
+
+        .card h4 {
+            color: #2e7d32;
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #1a202c;
+            color: #a0aec0;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 5rem;
+            font-size: 0.95rem;
+        }
+
+        footer strong {
+            color: #fff;
+        }
+
+        /* Responsividade para Celulares */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2rem; }
+            header .lema { font-size: 1.1rem; }
+            nav { flex-direction: column; text-align: center; }
+            nav a { margin: 0.3rem 0; }
+            .equilibrio-container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Projeto Agrinho 2026</h1>
+        <div class="lema">"Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente"</div>
+    </header>
+
+    <nav>
+        <a href="#tema">O Tema</a>
+        <a href="#equilibrio">O Equilíbrio</a>
+        <a href="#projetos">Nossos Projetos</a>
+        <a href="#escola">Nossa Escola</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="tema">
+            <h2>Refletindo sobre o Tema</h2>
+            <p>Em 2026, o desafio do Programa Agrinho nos convida a pensar criticamente sobre como o campo pode continuar crescendo e alimentando o mundo sem esgotar os recursos naturais. Ser um "Agro Forte" significa usar a tecnologia, a ciência e a gestão inteligente para produzir mais e melhor. Ser "Sustentável" é garantir que a água, o solo e as florestas sejam preservados para as próximas gerações.</p>
+        </section>
+
+        <section id="equilibrio">
+            <h2>Como alcançar o equilíbrio?</h2>
+            <p>O coração do nosso projeto está em mostrar que a produção agrícola e a conservação ambiental não são inimigas, mas sim parceiras fundamentais.</p>
+            
+            <div class="equilibrio-container">
+                <div class="coluna agro-forte">
+                    <h3>🚜 Produção Eficiente</h3>
+                    <p>Uso de tecnologia de precisão, maquinários modernos, rotação de culturas e bioinsumos que aumentam a colheita reduzindo o desperdício de recursos.</p>
+                </div>
+                <div class="coluna futuro-sustentavel">
+                    <h3>🌳 Cuidado Ambiental</h3>
+                    <p>Preservação das Matas Ciliares, proteção das nascentes de água, manutenção de áreas de reserva legal e manejo correto do solo para evitar a erosão.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos">
+            <h2>Nossas Ideias e Produções</h2>
+            <p>Confira as atividades práticas desenvolvidas pelos alunos para concorrer nas categorias do Agrinho deste ano:</p>
+            
+            <div class="grid-trabalhos">
+                <div class="card">
+                    <h4>📝 Categoria Redação</h4>
+                    <p>Textos e reflexões desenvolvidos em sala de aula discutindo soluções para a escassez de água e o papel do jovem agricultor.</p>
+                </div>
+                <div class="card">
+                    <h4>🎨 Categoria Desenho</h4>
+                    <p>Expressões artísticas dos alunos das séries iniciais ilustrando a beleza da convivência harmônica entre os animais e a lavoura.</p>
+                </div>
+                <div class="card">
+                    <h4>💡 Experiência Pedagógica</h4>
+                    <p>Ações práticas que movimentaram a escola, como maquetes de fazendas sustentáveis e experimentos com compostagem orgânica.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="escola">
+            <h2>Participe Conosco</h2>
+            <p>Este site foi construído para documentar e compartilhar o aprendizado dos nossos alunos durante o concurso do Agrinho 2026.</p>
+            <br>
+            <p><strong>Instituição:</strong> [Insira o Nome da Sua Escola Aqui]</p>
+            <p><strong>Professor(a) Orientador(a):</strong> [Nome do Professor]</p>
+            <p><strong>Turma:</strong> [Ex: 5º Ano / 9º Ano / Ensino Médio]</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Projeto desenvolvido para o <strong>Concurso Agrinho 2026</strong>.</p>
+        <p>Semeando educação, colhendo cidadania.</p>
+    </footer>
+
+</body>
+</html>
